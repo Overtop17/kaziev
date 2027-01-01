@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:url" content="https://overtop17.github.io/kaziev/smi/ponurovskij/">
+<title>Об «Имаме Шамиле» и о пьесах — Шапи Казиев</title>
+<meta name="description" content="Писатель, драматург и сценарист из Махачкалы. Он написал биографии имама Шамиля и Расула Гамзатова для серии «Жизнь замечательных людей», исторические романы о Дагестане, около тридцати пьес, стихи для детей и тексты песен.">
+<meta property="og:title" content="Об «Имаме Шамиле» и о пьесах — Шапи Казиев">
+<meta property="og:description" content="Писатель, драматург и сценарист из Махачкалы. Он написал биографии имама Шамиля и Расула Гамзатова для серии «Жизнь замечательных людей», исторические романы о Дагестане, около тридцати пьес, стихи для детей и тексты песен.">
+<meta property="og:image" content="https://overtop17.github.io/kaziev/assets/og.jpg">
+<meta name="theme-color" content="#1b2a70">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/kaziev/assets/icon.png">
+<link rel="apple-touch-icon" href="/kaziev/assets/icon.png">
+<link rel="preload" href="/kaziev/assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/kaziev/assets/site.css?71bb3c">
+<script>
+// Часы сайта: светлая или тёмная тема и время суток на ковре. Выбор кнопкой действует до ближайшего рассвета или заката.
+(() => {
+  const el = document.documentElement, K = "kz-mode"; el.classList.add("js");
+  const sun = d => { const y = (d - new Date(d.getFullYear(), 0, 0)) / 864e5, c = Math.cos((y + 10) / 365.25 * 2 * Math.PI); return [6.2 + 1.3 * c, 18.4 - 1.7 * c]; };   // восход и закат на широте Дагестана
+  const hour = d => d.getHours() + d.getMinutes() / 60;
+  const real = (d = new Date()) => { const h = hour(d), [r, s] = sun(d); return h < r - .6 || h >= s + .6 ? "night" : h < r + .5 ? "dawn" : h < s - .6 ? "day" : "dusk"; };
+  const pick = () => { try { const v = JSON.parse(localStorage.getItem(K)); if (v && v.until > Date.now()) return v.m; } catch {} return null; };
+  const KZ = window.KZ = {
+    phase: () => { const p = pick(), r = real(); return !p ? r : p === "dark" ? "night" : "day"; },
+    now: () => { const d = new Date(), h = hour(d), [r, s] = sun(d), n = 24 - s + r, free = KZ.phase() === real(); return { day: free ? (h - r) / (s - r) : .66, night: free ? ((h - s + 24) % 24) / n : .6 }; },
+    moon: () => ((Date.now() - Date.UTC(2000, 0, 6, 18, 14)) / 864e5 / 29.530588853 % 1 + 1) % 1,
+    apply: () => { const t = KZ.phase() === "night" ? "dark" : "light"; if (el.dataset.theme !== t) { el.dataset.theme = t; dispatchEvent(new Event("kz:time")); } },
+    flip: () => { const m = el.dataset.theme === "dark" ? "light" : "dark", d = new Date(); let u = +d; do u += 6e5; while ((real(new Date(u)) === "night") === (real(d) === "night")); try { localStorage.setItem(K, JSON.stringify({ m, until: u })); } catch { } KZ.apply(); }
+  };
+  KZ.apply(); setInterval(KZ.apply, 60000);
+})();
+</script>
+<script src="/kaziev/assets/site.js?71bb3c" defer></script>
+
+</head>
+<body class="">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top">
+  <a class="brand" href="/kaziev/">Шапи Казиев</a>
+  <nav class="links" aria-label="Основные разделы">
+    <a href="/kaziev/biografiya/">Биография</a><a href="/kaziev/knigi/">Книги</a><a href="/kaziev/teatr/">Театр</a><a href="/kaziev/kino/">Кино</a><a href="/kaziev/teksty/">Тексты</a><a href="/kaziev/pesni/">Песни</a><a href="/kaziev/smi/" aria-current="page">СМИ</a><a href="/kaziev/foto/">Фото</a>
+  </nav>
+  <button class="mode" type="button" aria-label="Тёмная тема" title="Тёмная тема"><svg viewBox="0 0 13 13" aria-hidden="true"><path class="i-sun" d="M6 0h1v2H6zM6 11h1v2H6zM0 6h2v1H0zM11 6h2v1h-2zM2 2h1v1H2zM10 2h1v1h-1zM2 10h1v1H2zM10 10h1v1h-1zM5 3h3v1H5zM4 4h5v5H4zM3 5h1v3H3zM9 5h1v3H9zM5 9h3v1H5z"/><path class="i-moon" d="M4 1h3v1H6v1H5v4h1v1h1v1h4v-1h1v1h-1v1h-1v1H9v1H4v-1H3v-1H2V9H1V4h1V3h1V2h1z"/></svg></button>
+  <a class="menu-btn" href="#all" aria-haspopup="dialog">Все разделы</a>
+</header>
+<main id="main">
+
+<div class="band band-indigo">
+  <div class="w">
+    <div class="band-t">
+      <a class="back" href="/kaziev/smi/">СМИ</a>
+      <h1>Об «Имаме Шамиле» и о пьесах</h1>
+      <p class="sub">Андрей Понуровский, историк</p>
+    </div>
+    
+  </div>
+  <div class="edge" aria-hidden="true"></div>
+</div>
+
+<article class="read w"><div class="text"><p>Горы… Синева… Луч солнца, вдруг появившийся из облаков…, парящий с раскрытыми крылами высоко в небе… Всё это — Кавказ. Это жизнь, борьба за жизнь… Это долг и честь… Это манящее слово СВОБОДА… Всё это Кавказ.</p>
+<p>Он был непримирим к своим покорителям и стойко выдерживал все нападки. Ведь это — Кавказ. Он неотъемлемо связан с историей нашего государства, с историей — всего человечества. Много слов о нём сказано в поэзии и в прозе. Книга Имам Шамиль также посвящена ему. Да, именно ему.</p>
+<p>Одним из сынов Кавказа является Шамиль. В сложное время — Шамиль отважился на проведение реформ. Военные, денежные, управленческие, обрядовые и в сфере образования. На Кавказе появился Кодекс Шамиля. Он отстаивал интересы своего народа любым путём… в боях и в мире. И всё-таки мир восторжествовал над войной. Ему многое пришлось пережить на своём веку. И всё-таки он почил как истинный праведник на родине Пророка. И это почётно…</p>
+<p>В книге хорошо раскрыты обычаи, традиции народов Кавказа. Только благодаря им непосвященный человек сможет понять устремления, убеждения гордого кавказского народа. Понять его истину, задуматься о цели жизни. Задуматься о своей истории, о своих истоках.</p>
+<p>Автор даёт хороший экскурс в историю взаимоотношений Кавказа и России. Читатель узнает много нового, чего прежде не знал. Перед читателем проходят образы выдающихся людей прошлого — генералов Ермолова, Паскевича, дипломата и драматурга Грибоедова, Пушкина…</p>
+<p>Безусловно, книга будет интересна не только историку, но и простому читателю, истинно любящему свою родину и интересующемуся её историей.</p><h2>О пьесах Шапи Казиева</h2><p>Говорят, что драматургию трудно читать, и её не нужно видеть (на сцене, в спектаклях). Возможно это и правда, но есть некоторые произведения, которые не менее интересно читать. К таким произведениям можно отнести и пьесы Шапи Казиева. Сборник «В раю проездом» включает в себя девять его избранных пьес. Удивляет их многообразие: исторические, современные и детско-юмористические.</p>
+<p>К первым относятся — «Бестужев», «Ватан» и «Шамиль».</p>
+<p>«Бестужев» — пьеса о судьбе известного декабриста, о его жизни на Кавказе. Это пьеса о любви.</p>
+<p>«Ватан» (Родина), Кавказские обычаи, традиции и нравы. Гордый Кавказ противостоит правителю Персии Надир-шаху и его великой армии. И гибли молодые герои, принося победу на своих окровавленных плечах и изгоняя врага за пределы своей РОДИНы.</p>
+<p>«Шамиль». Калуга, 19 век, его середина. Мог ли он подумать о том, что так кончится всё. Всё, что он защищал, чему посвятил всю свою жизнь. Почетный пленник, нашедший свой покой на святой земле…</p>
+<p>Ко вторым относятся — «Русская рулетка», «В раю проездом», «Контрабанда» и «Предок».</p>
+<p>«Русская рулетка». Слёзы. Госпиталь. Война. И как в ней уцелеть… Четверо одноклассников пытаются держаться вместе и защищать свою школу. У каждого из них уже было в жизни счастье и горе… Но они держатся друг за друга. Ведь случается всякое. Но и среди них находится один, который во всём разуверился, и начинает мстить… Мстить жестоко, губя своих друзей.</p>
+<p>«В раю проездом» Жизнь летит как скорый поезд. Вокруг постоянно что-то происходит, появляются новые люди (не всегда приятные). Но всё это не то. Остаются только надежда на встречу родного, близкого тебе по духу человека, и вера в то, что «следующая остановка — моя». А пока поезд жизни летит в вечность.</p>
+<p>«Контрабанда». Время перемен. Время тревог и потерянных надежд. Остаётся последняя возможность хоть что-нибудь справить в жизни. И вот делаешь тот самый, роковой шаг…</p>
+<p>«Предок». Человек без своих корней — не человек. Важно помнить своих предков, чтить их память. И если позабудешь о них, то может случиться что-то непоправимое… Смешной трагифарс, который заставляет задуматься о серьезных вещах.</p>
+<p>К третьим относятся «Золотой осёл Насретдина» и «Приключение горы».</p>
+<p>«Золотой осёл Насретдина». Веселая пьеса о том, что добро всегда побеждает зло. О хитрости и жадности. О том, что даже простой осёл может оказаться золотым.</p>
+<p>«Приключение горы». Даже гора ищет веселых приключений, а вместе с ней и хитрец Далалай, фантазёр и проказник. И всё-таки оказывается, что милей и нужней всего «Край родной»!</p><p class="by">Андрей Понуровский, историк</p></div></article><p class="next w">О книге: <a href="/kaziev/knigi/imam-shamil/">«Имам Шамиль»</a></p>
+</main>
+<footer class="foot" id="all">
+  <div class="edge" aria-hidden="true"></div>
+  <div class="w">
+    <p class="foot-name">Шапи Казиев</p>
+    <ul class="foot-links">
+      <li><a href="/kaziev/biografiya/">Биография</a><span>Жизнь по главам, даты, награды</span></li><li><a href="/kaziev/knigi/">Книги</a><span>Романы, биографии, оглавления, отзывы</span></li><li><a href="/kaziev/teatr/">Театр</a><span>Семь пьес, спектакли, афиши, радио</span></li><li><a href="/kaziev/sobytiya/">События</a><span>Спектакли и вечера памяти</span></li><li><a href="/kaziev/kino/">Кино</a><span>Фильмы о Шамиле и Гамзатове</span></li><li><a href="/kaziev/kino/scenarii/">Киносценарии</a><span>Три неснятых фильма</span></li><li><a href="/kaziev/teksty/">Тексты</a><span>Рассказ, роман, стихи, перевод</span></li><li><a href="/kaziev/deti/">Детям</a><span>«Горская азбука» и сказка</span></li><li><a href="/kaziev/pesni/">Песни</a><span>Альбом «Песни вершин»</span></li><li><a href="/kaziev/smi/">СМИ</a><span>Статьи, интервью и репортажи</span></li><li><a href="/kaziev/foto/">Фото</a><span>Альбом со старого сайта</span></li><li><a href="/kaziev/shamil/">Имам Шамиль</a><span>Портреты, книги и фильмы</span></li><li><a href="/kaziev/hronika/">Хроника</a><span>Новости 2008–2012 годов</span></li><li><a href="/kaziev/gostevaya/">Гостевая</a><span>Письма читателей и ответы</span></li><li><a href="/kaziev/en/">English</a><span>About the writer and his books</span></li><li><a href="/kaziev/poisk/">Поиск</a><span>По всем страницам сайта</span></li>
+    </ul>
+    <p class="foot-note">Тексты и пьесы © Шапи Казиев. Сайт собран по материалам kaziev.ru, публикациям и архивам. <a href="/kaziev/istochniki/">Источники</a></p>
+  </div>
+</footer>
+<dialog class="menu" aria-label="Все разделы">
+  <div class="menu-in">
+    <div class="menu-head"><p>Все разделы</p><button type="button" class="x" data-close>Закрыть</button></div>
+    <form class="find" action="/kaziev/poisk/" role="search"><label for="mq">Поиск по сайту</label><div><input id="mq" name="q" type="search" placeholder="Например, Ахульго" autocomplete="off"><button type="submit">Найти</button></div></form>
+    <ul><li><a href="/kaziev/biografiya/">Биография</a><span>Жизнь по главам, даты, награды</span></li><li><a href="/kaziev/knigi/">Книги</a><span>Романы, биографии, оглавления, отзывы</span></li><li><a href="/kaziev/teatr/">Театр</a><span>Семь пьес, спектакли, афиши, радио</span></li><li><a href="/kaziev/sobytiya/">События</a><span>Спектакли и вечера памяти</span></li><li><a href="/kaziev/kino/">Кино</a><span>Фильмы о Шамиле и Гамзатове</span></li><li><a href="/kaziev/kino/scenarii/">Киносценарии</a><span>Три неснятых фильма</span></li><li><a href="/kaziev/teksty/">Тексты</a><span>Рассказ, роман, стихи, перевод</span></li><li><a href="/kaziev/deti/">Детям</a><span>«Горская азбука» и сказка</span></li><li><a href="/kaziev/pesni/">Песни</a><span>Альбом «Песни вершин»</span></li><li><a href="/kaziev/smi/" aria-current="page">СМИ</a><span>Статьи, интервью и репортажи</span></li><li><a href="/kaziev/foto/">Фото</a><span>Альбом со старого сайта</span></li><li><a href="/kaziev/shamil/">Имам Шамиль</a><span>Портреты, книги и фильмы</span></li><li><a href="/kaziev/hronika/">Хроника</a><span>Новости 2008–2012 годов</span></li><li><a href="/kaziev/gostevaya/">Гостевая</a><span>Письма читателей и ответы</span></li><li><a href="/kaziev/en/">English</a><span>About the writer and his books</span></li><li><a href="/kaziev/poisk/">Поиск</a><span>По всем страницам сайта</span></li></ul>
+  </div>
+</dialog>
+</body>
+</html>

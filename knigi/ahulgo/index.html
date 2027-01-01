@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:url" content="https://overtop17.github.io/kaziev/knigi/ahulgo/">
+<title>Ахульго — Шапи Казиев</title>
+<meta name="description" content="Лето 1839 года. Войска генерала Граббе осаждают Ахульго, гору-крепость Шамиля. Три месяца штурмов и переговоров писатель показывает с обеих сторон: глазами горцев, солдат, генеральской семьи и петербургского двора. Роман">
+<meta property="og:title" content="Ахульго — Шапи Казиев">
+<meta property="og:description" content="Лето 1839 года. Войска генерала Граббе осаждают Ахульго, гору-крепость Шамиля. Три месяца штурмов и переговоров писатель показывает с обеих сторон: глазами горцев, солдат, генеральской семьи и петербургского двора. Роман">
+<meta property="og:image" content="https://overtop17.github.io/kaziev/assets/og.jpg">
+<meta name="theme-color" content="#1b2a70">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/kaziev/assets/icon.png">
+<link rel="apple-touch-icon" href="/kaziev/assets/icon.png">
+<link rel="preload" href="/kaziev/assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/kaziev/assets/site.css?71bb3c">
+<script>
+// Часы сайта: светлая или тёмная тема и время суток на ковре. Выбор кнопкой действует до ближайшего рассвета или заката.
+(() => {
+  const el = document.documentElement, K = "kz-mode"; el.classList.add("js");
+  const sun = d => { const y = (d - new Date(d.getFullYear(), 0, 0)) / 864e5, c = Math.cos((y + 10) / 365.25 * 2 * Math.PI); return [6.2 + 1.3 * c, 18.4 - 1.7 * c]; };   // восход и закат на широте Дагестана
+  const hour = d => d.getHours() + d.getMinutes() / 60;
+  const real = (d = new Date()) => { const h = hour(d), [r, s] = sun(d); return h < r - .6 || h >= s + .6 ? "night" : h < r + .5 ? "dawn" : h < s - .6 ? "day" : "dusk"; };
+  const pick = () => { try { const v = JSON.parse(localStorage.getItem(K)); if (v && v.until > Date.now()) return v.m; } catch {} return null; };
+  const KZ = window.KZ = {
+    phase: () => { const p = pick(), r = real(); return !p ? r : p === "dark" ? "night" : "day"; },
+    now: () => { const d = new Date(), h = hour(d), [r, s] = sun(d), n = 24 - s + r, free = KZ.phase() === real(); return { day: free ? (h - r) / (s - r) : .66, night: free ? ((h - s + 24) % 24) / n : .6 }; },
+    moon: () => ((Date.now() - Date.UTC(2000, 0, 6, 18, 14)) / 864e5 / 29.530588853 % 1 + 1) % 1,
+    apply: () => { const t = KZ.phase() === "night" ? "dark" : "light"; if (el.dataset.theme !== t) { el.dataset.theme = t; dispatchEvent(new Event("kz:time")); } },
+    flip: () => { const m = el.dataset.theme === "dark" ? "light" : "dark", d = new Date(); let u = +d; do u += 6e5; while ((real(new Date(u)) === "night") === (real(d) === "night")); try { localStorage.setItem(K, JSON.stringify({ m, until: u })); } catch { } KZ.apply(); }
+  };
+  KZ.apply(); setInterval(KZ.apply, 60000);
+})();
+</script>
+<script src="/kaziev/assets/site.js?71bb3c" defer></script>
+
+</head>
+<body class="">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top">
+  <a class="brand" href="/kaziev/">Шапи Казиев</a>
+  <nav class="links" aria-label="Основные разделы">
+    <a href="/kaziev/biografiya/">Биография</a><a href="/kaziev/knigi/" aria-current="page">Книги</a><a href="/kaziev/teatr/">Театр</a><a href="/kaziev/kino/">Кино</a><a href="/kaziev/teksty/">Тексты</a><a href="/kaziev/pesni/">Песни</a><a href="/kaziev/smi/">СМИ</a><a href="/kaziev/foto/">Фото</a>
+  </nav>
+  <button class="mode" type="button" aria-label="Тёмная тема" title="Тёмная тема"><svg viewBox="0 0 13 13" aria-hidden="true"><path class="i-sun" d="M6 0h1v2H6zM6 11h1v2H6zM0 6h2v1H0zM11 6h2v1h-2zM2 2h1v1H2zM10 2h1v1h-1zM2 10h1v1H2zM10 10h1v1h-1zM5 3h3v1H5zM4 4h5v5H4zM3 5h1v3H3zM9 5h1v3H9zM5 9h3v1H5z"/><path class="i-moon" d="M4 1h3v1H6v1H5v4h1v1h1v1h4v-1h1v1h-1v1h-1v1H9v1H4v-1H3v-1H2V9H1V4h1V3h1V2h1z"/></svg></button>
+  <a class="menu-btn" href="#all" aria-haspopup="dialog">Все разделы</a>
+</header>
+<main id="main">
+
+<div class="band band-madder">
+  <div class="w">
+    <div class="band-t">
+      <a class="back" href="/kaziev/knigi/">Книги</a>
+      <h1>Ахульго</h1>
+      <p class="sub">Исторический роман о Кавказской войне</p>
+    </div>
+    
+  </div>
+  <div class="edge" aria-hidden="true"></div>
+</div>
+
+<section class="book w"><div class="book-c"><img src="/kaziev/img/ahulgo-3a74b.webp" width="1140" height="1753" alt="Обложка книги «Ахульго»" decoding="async"></div><div class="book-t text"><p>Лето 1839 года. Войска генерала Граббе осаждают Ахульго, гору-крепость Шамиля. Три месяца штурмов и переговоров писатель показывает с обеих сторон: глазами горцев, солдат, генеральской семьи и петербургского двора.</p><p>Роман издавали в трёх вариантах: в шёлке, в футляре и обычный. За него Шапи Казиев получил премию имени Расула Гамзатова и Государственную премию Дагестана.</p><section class="where" id="gde"><h2>Купить и почитать</h2><dl class="shops"><div><dt>Электронная</dt><dd><p>Отрывок в «Литрес» бесплатный.</p><ul><li><a class="shop" href="https://www.litres.ru/book/shapi-kaziev/ahulgo-8671798/" rel="noopener" target="_blank">Литрес</a></li><li><a class="shop" href="https://mybook.ru/author/shapi-kaziev/ahulgo/" rel="noopener" target="_blank">MyBook, по подписке</a></li><li><a class="shop" href="https://play.google.com/store/books/details?id=aK1gBwAAQBAJ" rel="noopener" target="_blank">Google Play</a></li></ul></dd></div><div><dt>Бумажная</dt><dd><p>В «Лабиринте» и «Читай-городе» её нет.</p><ul><li><a class="shop" href="https://www.ozon.ru/search/?text=%D0%9A%D0%B0%D0%B7%D0%B8%D0%B5%D0%B2%20%D0%90%D1%85%D1%83%D0%BB%D1%8C%D0%B3%D0%BE" rel="noopener" target="_blank">Искать на Ozon</a></li></ul></dd></div><div><dt>В библиотеке</dt><dd><ul><li><a class="shop" href="https://search.rsl.ru/ru/search#q=%D0%9A%D0%B0%D0%B7%D0%B8%D0%B5%D0%B2%20%D0%A8%D0%B0%D0%BF%D0%B8%20%D0%90%D1%85%D1%83%D0%BB%D1%8C%D0%B3%D0%BE" rel="noopener" target="_blank">Каталог РГБ</a></li></ul></dd></div></dl><p class="meta"><a href="/kaziev/knigi/gde-kupit/">Все книги одним списком</a></p></section><dl class="facts"><div><dt>Издательство</dt><dd>«Эпоха», Махачкала</dd></div><div><dt>Издания</dt><dd>2008, 2010</dd></div><div><dt>Объём</dt><dd>488 страниц</dd></div><div><dt>ISBN</dt><dd>978-5-98390-047-9</dd></div></dl></div></section><section class="w qs"><blockquote class="say-q"><p>«Роман большой, но не отпускает до последней страницы».</p><footer>Владимир Мухин, «Независимое военное обозрение»</footer></blockquote></section><section class="w sung"><div><h2>Песня «Ахульго»</h2><p>Из альбома на стихи Шапи Казиева.</p><p><a href="/kaziev/pesni/">Весь альбом «Песни вершин»</a></p></div><ol class="tracks"><li data-n="3:57"><b>Ахульго</b><span class="who">Поёт Мурад Магомедов, музыка Гасана Джавлаова</span><audio controls preload="none" src="/kaziev/audio/ahulgo.m4a"></audio></li></ol></section><section class="w"><h2>О книге в прессе</h2><ul class="plist"><li><a href="/kaziev/smi/#d2015-05-19">Роман мирового уровня</a><span>«Дагестанская правда», 19 мая 2015</span></li><li><a href="/kaziev/smi/muhin-ahulgo/">Полуденный жар долины Дагестана</a><span>«Независимое военное обозрение», 26 августа 2011</span></li><li><a href="/kaziev/smi/#d2011-07">Писатель Шапи Казиев: «У нас талантливая молодёжь»</a><span>Российский конгресс народов Кавказа, июль 2011</span></li><li><a href="/kaziev/smi/chalaev-ahulgo/">О романе «Ахульго»</a><span>Ширвани Чалаев, композитор, июль 2011</span></li><li><a href="/kaziev/smi/#d2011-03-24">Надир-шах и Гора зова</a><span>«НГ-Exlibris», 24 марта 2011</span></li><li><a href="/kaziev/smi/dadaev-bessmertie-ahulgo/">Бессмертие Ахульго</a><span>«Дагестанская правда», 13 февраля 2009</span></li><li><a href="/kaziev/smi/ramazanov-znat-istoriyu/">Знать свою историю</a><span>«Дагестанская правда», 13 февраля 2009</span></li><li><a href="/kaziev/smi/sanaeva-ahulgo/">Война и мир романа «Ахульго»</a><span>Журнал «Бизнес-Успех», май 2008</span></li></ul></section><section class="w strip-s"><h2>Иллюстрации</h2><ul class="strip" style="--H:160px" tabindex="0" aria-label="Иллюстрации"><li><a class="zoom" aria-label="Увеличить картинку 1" href="/kaziev/img/ahulgo-00-904cd.webp"><img src="/kaziev/img/ahulgo-00-904cd.webp" width="122" height="160" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 2" href="/kaziev/img/ahulgo-01-96d49.webp"><img src="/kaziev/img/ahulgo-01-96d49.webp" width="122" height="123" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 3" href="/kaziev/img/ahulgo-02-8b4f1.webp"><img src="/kaziev/img/ahulgo-02-8b4f1.webp" width="122" height="80" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 4" href="/kaziev/img/ahulgo-03-611c7.webp"><img src="/kaziev/img/ahulgo-03-611c7.webp" width="122" height="146" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 5" href="/kaziev/img/ahulgo-04-eb9c5.webp"><img src="/kaziev/img/ahulgo-04-eb9c5.webp" width="122" height="143" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 6" href="/kaziev/img/ahulgo-05-6153c.webp"><img src="/kaziev/img/ahulgo-05-6153c.webp" width="122" height="146" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 7" href="/kaziev/img/ahulgo-06-4e971.webp"><img src="/kaziev/img/ahulgo-06-4e971.webp" width="110" height="160" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 8" href="/kaziev/img/ahulgo-07-cb3d0.webp"><img src="/kaziev/img/ahulgo-07-cb3d0.webp" width="122" height="146" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 9" href="/kaziev/img/ahulgo-08-1d63c.webp"><img src="/kaziev/img/ahulgo-08-1d63c.webp" width="122" height="124" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 10" href="/kaziev/img/ahulgo-09-365b6.webp"><img src="/kaziev/img/ahulgo-09-365b6.webp" width="111" height="160" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 11" href="/kaziev/img/ahulgo-10-30d46.webp"><img src="/kaziev/img/ahulgo-10-30d46.webp" width="122" height="160" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 12" href="/kaziev/img/ahulgo-11-0702a.webp"><img src="/kaziev/img/ahulgo-11-0702a.webp" width="122" height="133" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 13" href="/kaziev/img/ahulgo-12-252e0.webp"><img src="/kaziev/img/ahulgo-12-252e0.webp" width="122" height="147" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 14" href="/kaziev/img/ahulgo-13-14dde.webp"><img src="/kaziev/img/ahulgo-13-14dde.webp" width="122" height="147" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 15" href="/kaziev/img/ahulgo-14-46f58.webp"><img src="/kaziev/img/ahulgo-14-46f58.webp" width="114" height="160" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 16" href="/kaziev/img/ahulgo-15-e8646.webp"><img src="/kaziev/img/ahulgo-15-e8646.webp" width="85" height="159" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 17" href="/kaziev/img/ahulgo-16-e3dcb.webp"><img src="/kaziev/img/ahulgo-16-e3dcb.webp" width="98" height="160" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 18" href="/kaziev/img/ahulgo-17-e41c1.webp"><img src="/kaziev/img/ahulgo-17-e41c1.webp" width="122" height="92" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 19" href="/kaziev/img/ahulgo-18-fd561.webp"><img src="/kaziev/img/ahulgo-18-fd561.webp" width="122" height="93" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 20" href="/kaziev/img/ahulgo-19-b0967.webp"><img src="/kaziev/img/ahulgo-19-b0967.webp" width="101" height="160" alt="" loading="lazy" decoding="async"></a></li><li><a class="zoom" aria-label="Увеличить картинку 21" href="/kaziev/img/ahulgo-20-2f077.webp"><img src="/kaziev/img/ahulgo-20-2f077.webp" width="106" height="151" alt="" loading="lazy" decoding="async"></a></li></ul></section><nav class="after w" aria-label="Следующая книга"><a href="/kaziev/knigi/krah-tirana/"><span>Следующая книга</span><b>Крах тирана</b></a></nav>
+</main>
+<footer class="foot" id="all">
+  <div class="edge" aria-hidden="true"></div>
+  <div class="w">
+    <p class="foot-name">Шапи Казиев</p>
+    <ul class="foot-links">
+      <li><a href="/kaziev/biografiya/">Биография</a><span>Жизнь по главам, даты, награды</span></li><li><a href="/kaziev/knigi/">Книги</a><span>Романы, биографии, оглавления, отзывы</span></li><li><a href="/kaziev/teatr/">Театр</a><span>Семь пьес, спектакли, афиши, радио</span></li><li><a href="/kaziev/sobytiya/">События</a><span>Спектакли и вечера памяти</span></li><li><a href="/kaziev/kino/">Кино</a><span>Фильмы о Шамиле и Гамзатове</span></li><li><a href="/kaziev/kino/scenarii/">Киносценарии</a><span>Три неснятых фильма</span></li><li><a href="/kaziev/teksty/">Тексты</a><span>Рассказ, роман, стихи, перевод</span></li><li><a href="/kaziev/deti/">Детям</a><span>«Горская азбука» и сказка</span></li><li><a href="/kaziev/pesni/">Песни</a><span>Альбом «Песни вершин»</span></li><li><a href="/kaziev/smi/">СМИ</a><span>Статьи, интервью и репортажи</span></li><li><a href="/kaziev/foto/">Фото</a><span>Альбом со старого сайта</span></li><li><a href="/kaziev/shamil/">Имам Шамиль</a><span>Портреты, книги и фильмы</span></li><li><a href="/kaziev/hronika/">Хроника</a><span>Новости 2008–2012 годов</span></li><li><a href="/kaziev/gostevaya/">Гостевая</a><span>Письма читателей и ответы</span></li><li><a href="/kaziev/en/">English</a><span>About the writer and his books</span></li><li><a href="/kaziev/poisk/">Поиск</a><span>По всем страницам сайта</span></li>
+    </ul>
+    <p class="foot-note">Тексты и пьесы © Шапи Казиев. Сайт собран по материалам kaziev.ru, публикациям и архивам. <a href="/kaziev/istochniki/">Источники</a></p>
+  </div>
+</footer>
+<dialog class="menu" aria-label="Все разделы">
+  <div class="menu-in">
+    <div class="menu-head"><p>Все разделы</p><button type="button" class="x" data-close>Закрыть</button></div>
+    <form class="find" action="/kaziev/poisk/" role="search"><label for="mq">Поиск по сайту</label><div><input id="mq" name="q" type="search" placeholder="Например, Ахульго" autocomplete="off"><button type="submit">Найти</button></div></form>
+    <ul><li><a href="/kaziev/biografiya/">Биография</a><span>Жизнь по главам, даты, награды</span></li><li><a href="/kaziev/knigi/" aria-current="page">Книги</a><span>Романы, биографии, оглавления, отзывы</span></li><li><a href="/kaziev/teatr/">Театр</a><span>Семь пьес, спектакли, афиши, радио</span></li><li><a href="/kaziev/sobytiya/">События</a><span>Спектакли и вечера памяти</span></li><li><a href="/kaziev/kino/">Кино</a><span>Фильмы о Шамиле и Гамзатове</span></li><li><a href="/kaziev/kino/scenarii/">Киносценарии</a><span>Три неснятых фильма</span></li><li><a href="/kaziev/teksty/">Тексты</a><span>Рассказ, роман, стихи, перевод</span></li><li><a href="/kaziev/deti/">Детям</a><span>«Горская азбука» и сказка</span></li><li><a href="/kaziev/pesni/">Песни</a><span>Альбом «Песни вершин»</span></li><li><a href="/kaziev/smi/">СМИ</a><span>Статьи, интервью и репортажи</span></li><li><a href="/kaziev/foto/">Фото</a><span>Альбом со старого сайта</span></li><li><a href="/kaziev/shamil/">Имам Шамиль</a><span>Портреты, книги и фильмы</span></li><li><a href="/kaziev/hronika/">Хроника</a><span>Новости 2008–2012 годов</span></li><li><a href="/kaziev/gostevaya/">Гостевая</a><span>Письма читателей и ответы</span></li><li><a href="/kaziev/en/">English</a><span>About the writer and his books</span></li><li><a href="/kaziev/poisk/">Поиск</a><span>По всем страницам сайта</span></li></ul>
+  </div>
+</dialog>
+</body>
+</html>

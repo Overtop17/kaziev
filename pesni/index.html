@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:url" content="https://overtop17.github.io/kaziev/pesni/">
+<title>Песни — Шапи Казиев</title>
+<meta name="description" content="Писатель, драматург и сценарист из Махачкалы. Он написал биографии имама Шамиля и Расула Гамзатова для серии «Жизнь замечательных людей», исторические романы о Дагестане, около тридцати пьес, стихи для детей и тексты песен.">
+<meta property="og:title" content="Песни — Шапи Казиев">
+<meta property="og:description" content="Писатель, драматург и сценарист из Махачкалы. Он написал биографии имама Шамиля и Расула Гамзатова для серии «Жизнь замечательных людей», исторические романы о Дагестане, около тридцати пьес, стихи для детей и тексты песен.">
+<meta property="og:image" content="https://overtop17.github.io/kaziev/assets/og.jpg">
+<meta name="theme-color" content="#1b2a70">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/kaziev/assets/icon.png">
+<link rel="apple-touch-icon" href="/kaziev/assets/icon.png">
+<link rel="preload" href="/kaziev/assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/kaziev/assets/site.css?71bb3c">
+<script>
+// Часы сайта: светлая или тёмная тема и время суток на ковре. Выбор кнопкой действует до ближайшего рассвета или заката.
+(() => {
+  const el = document.documentElement, K = "kz-mode"; el.classList.add("js");
+  const sun = d => { const y = (d - new Date(d.getFullYear(), 0, 0)) / 864e5, c = Math.cos((y + 10) / 365.25 * 2 * Math.PI); return [6.2 + 1.3 * c, 18.4 - 1.7 * c]; };   // восход и закат на широте Дагестана
+  const hour = d => d.getHours() + d.getMinutes() / 60;
+  const real = (d = new Date()) => { const h = hour(d), [r, s] = sun(d); return h < r - .6 || h >= s + .6 ? "night" : h < r + .5 ? "dawn" : h < s - .6 ? "day" : "dusk"; };
+  const pick = () => { try { const v = JSON.parse(localStorage.getItem(K)); if (v && v.until > Date.now()) return v.m; } catch {} return null; };
+  const KZ = window.KZ = {
+    phase: () => { const p = pick(), r = real(); return !p ? r : p === "dark" ? "night" : "day"; },
+    now: () => { const d = new Date(), h = hour(d), [r, s] = sun(d), n = 24 - s + r, free = KZ.phase() === real(); return { day: free ? (h - r) / (s - r) : .66, night: free ? ((h - s + 24) % 24) / n : .6 }; },
+    moon: () => ((Date.now() - Date.UTC(2000, 0, 6, 18, 14)) / 864e5 / 29.530588853 % 1 + 1) % 1,
+    apply: () => { const t = KZ.phase() === "night" ? "dark" : "light"; if (el.dataset.theme !== t) { el.dataset.theme = t; dispatchEvent(new Event("kz:time")); } },
+    flip: () => { const m = el.dataset.theme === "dark" ? "light" : "dark", d = new Date(); let u = +d; do u += 6e5; while ((real(new Date(u)) === "night") === (real(d) === "night")); try { localStorage.setItem(K, JSON.stringify({ m, until: u })); } catch { } KZ.apply(); }
+  };
+  KZ.apply(); setInterval(KZ.apply, 60000);
+})();
+</script>
+<script src="/kaziev/assets/site.js?71bb3c" defer></script>
+
+</head>
+<body class="">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top">
+  <a class="brand" href="/kaziev/">Шапи Казиев</a>
+  <nav class="links" aria-label="Основные разделы">
+    <a href="/kaziev/biografiya/">Биография</a><a href="/kaziev/knigi/">Книги</a><a href="/kaziev/teatr/">Театр</a><a href="/kaziev/kino/">Кино</a><a href="/kaziev/teksty/">Тексты</a><a href="/kaziev/pesni/" aria-current="page">Песни</a><a href="/kaziev/smi/">СМИ</a><a href="/kaziev/foto/">Фото</a>
+  </nav>
+  <button class="mode" type="button" aria-label="Тёмная тема" title="Тёмная тема"><svg viewBox="0 0 13 13" aria-hidden="true"><path class="i-sun" d="M6 0h1v2H6zM6 11h1v2H6zM0 6h2v1H0zM11 6h2v1h-2zM2 2h1v1H2zM10 2h1v1h-1zM2 10h1v1H2zM10 10h1v1h-1zM5 3h3v1H5zM4 4h5v5H4zM3 5h1v3H3zM9 5h1v3H9zM5 9h3v1H5z"/><path class="i-moon" d="M4 1h3v1H6v1H5v4h1v1h1v1h4v-1h1v1h-1v1h-1v1H9v1H4v-1H3v-1H2V9H1V4h1V3h1V2h1z"/></svg></button>
+  <a class="menu-btn" href="#all" aria-haspopup="dialog">Все разделы</a>
+</header>
+<main id="main">
+
+<div class="band band-madder">
+  <div class="w">
+    <div class="band-t">
+      
+      <h1>Песни</h1>
+      <p class="sub">Стихи Шапи Казиева, положенные на музыку</p>
+    </div>
+    <img class="motif" src="/kaziev/assets/weave/pandur.png" width="420" height="230" alt="">
+  </div>
+  <div class="edge" aria-hidden="true"></div>
+</div>
+
+<section class="w pes"><div><h2>Песни вершин</h2><p class="big">Песни из альбома на стихи Шапи Казиева.</p><blockquote class="say-q"><p>«Создавая альбом, мы стремились перекинуть духовный мост между прошлым и будущим, воплотить в современных музыкальных формах нашу славную историю и прекрасные традиции. Надеюсь, эти песни найдут путь к сердцам горцев и всех друзей Дагестана».</p><footer>Шапи Казиев, буклет альбома</footer></blockquote></div><div class="cd"><img src="/kaziev/img/cd-page1-7508e.webp" width="591" height="527" alt="Обложка альбома «Песни вершин»" loading="lazy" decoding="async"></div></section>
+<section class="w album"><ol class="tracks"><li data-n="2:35"><b><i>1</i>Салам алейкум</b><span class="who">Музыка и исполнение Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/salam-alejkum.m4a"></audio></li><li data-n="2:33"><b><i>2</i>Берегите Дагестан</b><span class="who">Музыка и исполнение Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/beregite-dagestan.m4a"></audio></li><li data-n="7:15"><b><i>3</i>Шамиль и Шуайнат</b><span class="who">Поёт Далгат Кантулов, музыка Тагира Курачева. <a href="/kaziev/knigi/imam-shamil/">Книга «Имам Шамиль»</a></span><audio controls preload="none" src="/kaziev/audio/shamil-i-shuajnat.m4a"></audio></li><li data-n="4:21"><b><i>4</i>Магомед-Амин</b><span class="who">Поёт Далгат Кантулов, музыка Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/magomed-amin.m4a"></audio></li><li data-n="3:19"><b><i>5</i>Невеста Ахвердилава</b><span class="who">Музыка и исполнение Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/nevesta-ahverdilava.m4a"></audio></li><li data-n="3:57"><b><i>6</i>Ахульго</b><span class="who">Поёт Мурад Магомедов, музыка Гасана Джавлаова. <a href="/kaziev/knigi/ahulgo/">Роман «Ахульго»</a></span><audio controls preload="none" src="/kaziev/audio/ahulgo.m4a"></audio></li><li data-n="5:24"><b><i>7</i>Хаджи-Мурад</b><span class="who">Музыка и исполнение Далгата Кантулова</span><audio controls preload="none" src="/kaziev/audio/hadzhi-murat.m4a"></audio></li><li data-n="3:04"><b><i>8</i>Абрек</b><span class="who">Поёт Далгат Кантулов, музыка Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/abrek.m4a"></audio></li><li data-n="4:09"><b><i>9</i>Два ангела</b><span class="who">Поёт Гусейн Манапов, музыка Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/dva-angela.mp3"></audio></li><li data-n="4:59"><b><i>10</i>Пророк</b><span class="who">Поёт Гусейн Манапов, музыка Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/prorok.m4a"></audio></li><li data-n="4:33"><b><i>11</i>Золотая цепь</b><span class="who">Поёт Муртуз Магомедов, музыка Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/zolotaya-cep.m4a"></audio></li><li data-n="3:38"><b><i>12</i>Пять имамов</b><span class="who">Музыка и исполнение Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/pyat-imamov.m4a"></audio></li><li data-n="5:10"><b><i>13</i>Дагестан</b><span class="who">Музыка и исполнение Тагира Курачева</span><audio controls preload="none" src="/kaziev/audio/dagestan.m4a"></audio></li></ol><p class="meta">Автор идеи альбома: Магомед Юсупов. Аранжировка: Далгат Кантулов, Сергей Аведов.</p></section>
+<section class="w sung"><div><h2>Ещё одна песня</h2></div><ol class="tracks"><li data-n="5:25"><b>Дагестан, мой край</b><span class="who">Тагир Курачев. Отдельная запись, в альбом не вошла</span><audio controls preload="none" src="/kaziev/audio/dagestan-moj-kraj.m4a"></audio></li></ol></section>
+<section class="w"><h2>Песни на видео</h2><ul class="vgrid"><li><div class="vid" data-yt="JlDFx1k0TZk"><a class="vid-b" href="https://www.youtube.com/watch?v=JlDFx1k0TZk" aria-label="Смотреть: «Дагестан». Музыка Тагира Курачева. Поют Т. Курачев, М. Камалов, М. Магомедмирзоев"><img src="/kaziev/img/video-jldfx1k0tzk-3b5d2.webp" width="960" height="540" alt="" loading=lazy decoding="async"><span class="play" aria-hidden="true"></span><span class="dur">5:12</span></a></div><h3>«Дагестан»</h3><p class="meta">Музыка Тагира Курачева. Поют Т. Курачев, М. Камалов, М. Магомедмирзоев</p></li><li><div class="vid" data-yt="yNu1qAb0KX4"><a class="vid-b" href="https://www.youtube.com/watch?v=yNu1qAb0KX4" aria-label="Смотреть: «Хаджи-Мурад». Музыка и исполнение Далгата Кантулова"><img src="/kaziev/img/video-ynu1qab0kx4-7642a.webp" width="480" height="270" alt="" loading=lazy decoding="async"><span class="play" aria-hidden="true"></span><span class="dur">5:22</span></a></div><h3>«Хаджи-Мурад»</h3><p class="meta">Музыка и исполнение Далгата Кантулова</p></li><li><div class="vid" data-yt="Y76s8rkWOKk"><a class="vid-b" href="https://www.youtube.com/watch?v=Y76s8rkWOKk" aria-label="Смотреть: «Пророк». Музыка Тагира Курачева. Мужской хор «Дагестан»"><img src="/kaziev/img/video-y76s8rkwokk-557e4.webp" width="480" height="270" alt="" loading=lazy decoding="async"><span class="play" aria-hidden="true"></span><span class="dur">6:37</span></a></div><h3>«Пророк»</h3><p class="meta">Музыка Тагира Курачева. Мужской хор «Дагестан»</p></li><li><div class="vid" data-yt="J6ElfoeSPGA"><a class="vid-b" href="https://www.youtube.com/watch?v=J6ElfoeSPGA" aria-label="Смотреть: «Наш край». Музыка и исполнение Тагира Курачева. Концерт ко Дню Конституции Дагестана, 2012"><img src="/kaziev/img/video-j6elfoespga-776b9.webp" width="640" height="360" alt="" loading=lazy decoding="async"><span class="play" aria-hidden="true"></span><span class="dur">5:56</span></a></div><h3>«Наш край»</h3><p class="meta">Музыка и исполнение Тагира Курачева. Концерт ко Дню Конституции Дагестана, 2012</p></li><li><div class="vid" data-yt="tCr2Hne8vyk"><a class="vid-b" href="https://www.youtube.com/watch?v=tCr2Hne8vyk" aria-label="Смотреть: «Золотая цепь». Музыка Тагира Курачева. Поёт Муртуз Хайбулаев"><img src="/kaziev/img/video-tcr2hne8vyk-8ee44.webp" width="640" height="360" alt="" loading=lazy decoding="async"><span class="play" aria-hidden="true"></span><span class="dur">3:14</span></a></div><h3>«Золотая цепь»</h3><p class="meta">Музыка Тагира Курачева. Поёт Муртуз Хайбулаев</p></li><li><div class="vid" data-yt="nVdxBQl2rSU"><a class="vid-b" href="https://www.youtube.com/watch?v=nVdxBQl2rSU" aria-label="Смотреть: «Памяти Муслима Магомаева». Музыка Эрнесто де Куртиса. Поёт Михаил Котляров"><img src="/kaziev/img/video-nvdxbql2rsu-95666.webp" width="640" height="360" alt="" loading=lazy decoding="async"><span class="play" aria-hidden="true"></span><span class="dur">3:36</span></a></div><h3>«Памяти Муслима Магомаева»</h3><p class="meta">Музыка Эрнесто де Куртиса. Поёт Михаил Котляров</p></li></ul></section>
+<section class="w lyr" id="dagestan"><h2>Текст песни «Дагестан»</h2><div class="verse"><p>От теплого моря до снежных вершин<br>Раскинулась наша земля.<br>И мир украшают нарядом своим<br>Долины, сады и поля.</p><p>Пусть ярко сияет Кавказа звезда —<br>Под нею героев не счесть.<br>Превыше сокровищ ценились всегда<br>У горцев отвага и честь.</p><p class="ref"><i>Припев:</i><br>На счастье нам край этот дан —<br>Любимый родной Дагестан.<br>Здесь в мире веками живет<br>Красивый и гордый народ.</p><p>О дружбе, завещанной предками нам,<br>Слагают легенды в горах.<br>И рады повсюду друзьям-кунакам<br>В наших открытых домах.</p><p>Мы выросли, воздухом вольно дыша,<br>Орла наблюдая полет.<br>И где бы мы ни были, горца душа<br>На родину нас позовет.</p><p class="ref"><i>Припев:</i><br>На счастье нам край этот дан —<br>Любимый родной Дагестан.<br>Здесь в мире веками живет<br>Красивый и гордый народ.</p></div></section>
+<section class="w strip-s"><h2>Буклет альбома</h2><ul class="strip strip-l" tabindex="0" aria-label="Буклет"><li><a class="zoom" href="/kaziev/img/cd-page1-7508e.webp"><img src="/kaziev/img/cd-page1-7508e.webp" width="591" height="527" alt="Буклет альбома «Песни вершин»: обложка" loading="lazy" decoding="async"></a></li><li><a class="zoom" href="/kaziev/img/cd-page2-c3a9c.webp"><img src="/kaziev/img/cd-page2-c3a9c.webp" width="591" height="527" alt="Буклет альбома «Песни вершин»: разворот" loading="lazy" decoding="async"></a></li><li><a class="zoom" href="/kaziev/img/cd-page3-3b425.webp"><img src="/kaziev/img/cd-page3-3b425.webp" width="591" height="527" alt="Буклет альбома «Песни вершин»: разворот" loading="lazy" decoding="async"></a></li><li><a class="zoom" href="/kaziev/img/cd-page4-803f0.webp"><img src="/kaziev/img/cd-page4-803f0.webp" width="591" height="527" alt="Буклет альбома «Песни вершин»: разворот" loading="lazy" decoding="async"></a></li><li><a class="zoom" href="/kaziev/img/cd-page5-cfda5.webp"><img src="/kaziev/img/cd-page5-cfda5.webp" width="591" height="527" alt="Буклет альбома «Песни вершин»: разворот" loading="lazy" decoding="async"></a></li><li><a class="zoom" href="/kaziev/img/cd-page6-d4071.webp"><img src="/kaziev/img/cd-page6-d4071.webp" width="591" height="527" alt="Буклет альбома «Песни вершин»: список песен" loading="lazy" decoding="async"></a></li></ul></section>
+</main>
+<footer class="foot" id="all">
+  <div class="edge" aria-hidden="true"></div>
+  <div class="w">
+    <p class="foot-name">Шапи Казиев</p>
+    <ul class="foot-links">
+      <li><a href="/kaziev/biografiya/">Биография</a><span>Жизнь по главам, даты, награды</span></li><li><a href="/kaziev/knigi/">Книги</a><span>Романы, биографии, оглавления, отзывы</span></li><li><a href="/kaziev/teatr/">Театр</a><span>Семь пьес, спектакли, афиши, радио</span></li><li><a href="/kaziev/sobytiya/">События</a><span>Спектакли и вечера памяти</span></li><li><a href="/kaziev/kino/">Кино</a><span>Фильмы о Шамиле и Гамзатове</span></li><li><a href="/kaziev/kino/scenarii/">Киносценарии</a><span>Три неснятых фильма</span></li><li><a href="/kaziev/teksty/">Тексты</a><span>Рассказ, роман, стихи, перевод</span></li><li><a href="/kaziev/deti/">Детям</a><span>«Горская азбука» и сказка</span></li><li><a href="/kaziev/pesni/">Песни</a><span>Альбом «Песни вершин»</span></li><li><a href="/kaziev/smi/">СМИ</a><span>Статьи, интервью и репортажи</span></li><li><a href="/kaziev/foto/">Фото</a><span>Альбом со старого сайта</span></li><li><a href="/kaziev/shamil/">Имам Шамиль</a><span>Портреты, книги и фильмы</span></li><li><a href="/kaziev/hronika/">Хроника</a><span>Новости 2008–2012 годов</span></li><li><a href="/kaziev/gostevaya/">Гостевая</a><span>Письма читателей и ответы</span></li><li><a href="/kaziev/en/">English</a><span>About the writer and his books</span></li><li><a href="/kaziev/poisk/">Поиск</a><span>По всем страницам сайта</span></li>
+    </ul>
+    <p class="foot-note">Тексты и пьесы © Шапи Казиев. Сайт собран по материалам kaziev.ru, публикациям и архивам. <a href="/kaziev/istochniki/">Источники</a></p>
+  </div>
+</footer>
+<dialog class="menu" aria-label="Все разделы">
+  <div class="menu-in">
+    <div class="menu-head"><p>Все разделы</p><button type="button" class="x" data-close>Закрыть</button></div>
+    <form class="find" action="/kaziev/poisk/" role="search"><label for="mq">Поиск по сайту</label><div><input id="mq" name="q" type="search" placeholder="Например, Ахульго" autocomplete="off"><button type="submit">Найти</button></div></form>
+    <ul><li><a href="/kaziev/biografiya/">Биография</a><span>Жизнь по главам, даты, награды</span></li><li><a href="/kaziev/knigi/">Книги</a><span>Романы, биографии, оглавления, отзывы</span></li><li><a href="/kaziev/teatr/">Театр</a><span>Семь пьес, спектакли, афиши, радио</span></li><li><a href="/kaziev/sobytiya/">События</a><span>Спектакли и вечера памяти</span></li><li><a href="/kaziev/kino/">Кино</a><span>Фильмы о Шамиле и Гамзатове</span></li><li><a href="/kaziev/kino/scenarii/">Киносценарии</a><span>Три неснятых фильма</span></li><li><a href="/kaziev/teksty/">Тексты</a><span>Рассказ, роман, стихи, перевод</span></li><li><a href="/kaziev/deti/">Детям</a><span>«Горская азбука» и сказка</span></li><li><a href="/kaziev/pesni/" aria-current="page">Песни</a><span>Альбом «Песни вершин»</span></li><li><a href="/kaziev/smi/">СМИ</a><span>Статьи, интервью и репортажи</span></li><li><a href="/kaziev/foto/">Фото</a><span>Альбом со старого сайта</span></li><li><a href="/kaziev/shamil/">Имам Шамиль</a><span>Портреты, книги и фильмы</span></li><li><a href="/kaziev/hronika/">Хроника</a><span>Новости 2008–2012 годов</span></li><li><a href="/kaziev/gostevaya/">Гостевая</a><span>Письма читателей и ответы</span></li><li><a href="/kaziev/en/">English</a><span>About the writer and his books</span></li><li><a href="/kaziev/poisk/">Поиск</a><span>По всем страницам сайта</span></li></ul>
+  </div>
+</dialog>
+</body>
+</html>
